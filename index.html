@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autotech | Innovación y Tecnología Automotriz</title>
+    <link rel="stylesheet" href="estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">AUTO<span>TECH</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">Nosotros</a></li>
+            <li><a href="#products">Productos</a></li>
+            <li><a href="#process">Proceso</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+        <div class="cart-trigger" onclick="toggleCart()">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="hero" class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1>AUTOTECH</h1>
+                <p>Importación y venta de sistemas electrónicos de alta gama.</p>
+                <a href="#products" class="btn-main">Ver Tecnología</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container flex-grid">
+            <div class="text-block">
+                <h2 class="section-title">Sobre Nosotros</h2>
+                <p>En AUTOTECH nos especializamos en la importación y distribución de tecnología automotriz de alto rendimiento proveniente de Alemania. Trabajamos con sistemas electrónicos modernos diseñados para mejorar la seguridad, el desempeño y la experiencia de conducción.</p>
+            </div>
+            <div class="image-block">
+                <img src="imagenes/carro.png.jpeg" alt="Equipo Autotech" class="img-styled">
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="section bg-darker">
+        <div class="container">
+            <h2 class="section-title center">Catálogo Especializado</h2>
+            <div class="products-grid">
+                <div class="product-card" onclick="openModal('sensores')">
+                    <img src="imagenes/sensores3.png" alt="Sensores">
+                    <div class="card-info">
+                        <h3>Sensores</h3>
+                        <p>Precisión absoluta para el motor.</p>
+                        <span class="view-more">Ver modelos →</span>
+                    </div>
+                </div>
+                <div class="product-card" onclick="openModal('pantallas')">
+                    <img src="imagenes/pantalla.png.jpeg" alt="Pantallas">
+                    <div class="card-info">
+                        <h3>Pantallas</h3>
+                        <p>Infotenimiento de última generación.</p>
+                        <span class="view-more">Ver modelos →</span>
+                    </div>
+                </div>
+                <div class="product-card" onclick="openModal('gps')">
+                    <img src="imagenes/gps.jpeg" alt="GPS">
+                    <div class="card-info">
+                        <h3>Sistemas GPS</h3>
+                        <p>Seguridad y rastreo satelital.</p>
+                        <span class="view-more">Ver modelos →</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="section">
+        <div class="container">
+            <h2 class="section-title center">Import Process</h2>
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <div class="header-title"><span>1</span> Compra a proveedor en Alemania </div>
+                        <div class="icon-chevron"></div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <div class="accordion-text">
+                                 <p>Seleccionamos proveedores confiables en Alemania que fabrican sistemas electrónicos automotrices con altos estándares de calidad.</p>
+                                <strong>Antes de la compra, verificamos:</strong>
+                                <ul>
+                                    <li>Certificaciones del producto</li>
+                                    <li>Calidad y especificaciones técnicas</li>
+                                    <li>Condiciones de compra (precio, volumen, tiempos de entrega)</li>
+                                </ul>
+                                <p>Esto garantiza productos seguros, modernos y compatibles.</p>
+                            </div>
+                            <div class="accordion-image">
+                                <img src="imagenes/alemania.jpeg" alt="Alemania">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <div class="header-title"><span>2</span> Transporte internacional </div>
+                        <div class="icon-chevron"></div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <div class="accordion-text">
+                                 <p>Los productos son enviados desde Alemania mediante transporte marítimo internacional, ideal para soportar el peso de las mercancías.</p>
+                                <p>Utilizamos normas <strong>Incoterms</strong> para definir responsabilidades claras entre el proveedor y nuestra empresa.</p>
+                            </div>
+                            <div class="accordion-image">
+                                <img src="imagenes/transporte.png" alt="Transporte">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <div class="header-title"><span>3</span> Llegada a aduana en México </div>
+                        <div class="icon-chevron"></div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <div class="accordion-text">
+                                 <p>Al llegar al país, los productos pasan por el proceso aduanero:</p>
+                                <ul>
+                                    <li>Revisión de mercancía</li>
+                                    <li>Pago de impuestos y aranceles</li>
+                                    <li>Verificación de pedimentos y certificados de origen</li>
+                                </ul>
+                            </div>
+                            <div class="accordion-image">
+                                <img src="imagenes/angel.jpeg" alt="Aduana">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <div class="header-title"><span>4</span> Distribución a empresas </div>
+                        <div class="icon-chevron"></div>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="content-inner">
+                            <div class="accordion-text">
+                                <p>Se transporta la mercancía para su distribución a:</p>
+                                <ul>
+                                    <li>Talleres mecánicos</li>
+                                    <li>Empresas automotrices</li>
+                                    <li>Distribuidores de autopartes</li>
+                                </ul>
+                                <p>Garantizamos una entrega rápida y segura a nuestros clientes.</p>
+                            </div>
+                            <div class="accordion-image">
+                                <img src="imagenes/distribuicion.png" alt="Distribución">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            <h2 id="modal-title" class="section-title">Catálogo</h2>
+            <div id="modal-grid" class="modal-grid"></div>
+        </div>
+    </div>
+
+    <div id="cart-sidebar" class="cart-sidebar">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <span onclick="toggleCart()" style="cursor:pointer">✕</span>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-footer">
+            <h3>Total: $<span id="total-price">0</span></h3>
+            <div class="payment-section">
+                <p>Método de Pago:</p>
+                <select id="payment-method" class="payment-select">
+                    <option value="card">💳 Tarjeta Crédito/Débito</option>
+                    <option value="paypal">🅿️ PayPal</option>
+                    <option value="transfer">🏦 Transferencia SPEI</option>
+                </select>
+            </div>
+            <button class="btn-main" onclick="processOrder()" style="width:100%; margin-top: 15px;">Finalizar Compra</button>
+        </div>
+    </div>
+
+    <footer id="contact" class="footer">
+        <div class="container">
+            <h2 class="section-title center" style="color:white">Contacto</h2>
+            <div class="contact-data">
+                <p>📍 Ciudad de México, México</p>
+                <p>distribuidorautotech@gmail.com</p>
+            </div>
+            <p class="copy">&copy; 2026 Autotech México.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
